@@ -30,10 +30,12 @@ filters.forEach(button => button.addEventListener('click', () => {
 if (entries.length && history.state?.filter) filterBy(history.state.filter);
 const expand = document.querySelector('.expand');
 if (expand) {
-  const panels = [...document.querySelectorAll('.story details')];
+  const roles = document.querySelector('#roles');
+  const group = roles || document.querySelector('.story');
+  const panels = [...group.querySelectorAll('details')];
   const allOpen = () => panels.every(panel => panel.open);
   const sync = () => {
-    expand.textContent = allOpen() ? 'Collapse all' : 'Expand all';
+    expand.textContent = (allOpen() ? 'Collapse all' : 'Expand all') + (roles ? ' roles' : '');
   };
   panels.forEach(panel => panel.addEventListener('toggle', sync));
   expand.addEventListener('click', () => {
