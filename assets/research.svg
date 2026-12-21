@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img"><title>Illustration of tensile test coupons with narrow gauge sections</title><rect width="720" height="470" fill="#e9edf3"/><g font-family="Arial,sans-serif" fill="#172b42"><defs>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#e0e9f2"/><stop offset="1" stop-color="#adbbd2"/></linearGradient>
+<linearGradient id="hot" x2="0" y2="1"><stop stop-color="#ffab61"/><stop offset="1" stop-color="#e05f1b"/></linearGradient>
+<pattern id="texture" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V4" stroke="#334455" stroke-opacity=".22"/></pattern>
+<path id="coupon" d="M-239 -35H-133C-84 -35 -93 -17 -50 -17H50C93 -17 84 -35 133 -35H239V35H133C84 35 93 17 50 17H-50C-93 17 -84 35 -133 35H-239Z"/>
+<g id="sample"><use href="#coupon" fill="#333e52" transform="translate(-5 10)"/><use href="#coupon" fill="url(#shade)"/><use href="#coupon" fill="url(#texture)"/></g></defs>
+<g transform="translate(360 230) rotate(-21) skewX(17)"><use href="#sample" y="-100"/><use href="#coupon" fill="#a8410d" transform="translate(-5 10)"/><use href="#coupon" fill="url(#hot)"/><use href="#coupon" fill="url(#texture)"/><use href="#sample" y="100"/></g></g></svg>
