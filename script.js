@@ -28,11 +28,19 @@ filters.forEach(button => button.addEventListener('click', () => {
   history.replaceState({filter:button.dataset.filter}, '');
 }));
 if (entries.length && history.state?.filter) filterBy(history.state.filter);
-const views = document.querySelectorAll('[data-view]');
-const labels = {0:'Cutaway of the AG35 wing',2:'AG35 wing skin lifted above the internal frame',3:'Branching internal frame of the AG35 wing'};
-views.forEach(button => button.addEventListener('click', () => {
-  views.forEach(b => b.setAttribute('aria-pressed', String(b===button)));
-  const img = document.querySelector('.wing');
-  img.src = 'assets/wing'+button.dataset.view+'.webp';
-  img.alt = labels[button.dataset.view];
-}));
+const expand = document.querySelector('.expand');
+if (expand) {
+  const panels = [...document.querySelectorAll('.story details')];
+  const allOpen = () => panels.every(panel => panel.open);
+  const sync = () => {
+    expand.textContent = allOpen() ? 'Collapse all' : 'Expand all';
+  };
+  panels.forEach(panel => panel.addEventListener('toggle', sync));
+  expand.addEventListener('click', () => {
+    const open = !allOpen();
+    panels.forEach(panel => { panel.open = open; });
+    sync();
+  });
+  sync();
+  expand.hidden = false;
+}
