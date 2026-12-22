@@ -230,3 +230,6 @@ tbody th{font-weight:400}
 .reference a{width:100%;cursor:zoom-in}
 .case .demo:has([src$="mindstorms-course.mp4"]){max-width:508px}
 @media(max-width:740px){.demo figcaption{font-size:14px}.watchlink{margin-top:13px}}
+
+.z4m .thumb img,.bracket-figure .cad img{width:184%;height:auto;left:-47.45%;top:50%;translate:0 -45.4%}
+.bracket-figure figcaption{text-align:center;font-size:15px;color:var(--sub);line-height:1.5}
