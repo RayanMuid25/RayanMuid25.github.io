@@ -266,3 +266,9 @@ tbody th{font-weight:400}
  .components button{width:100%;padding:10px 2px;font-size:14px}
  .magnified{max-width:265px}
 }
+
+.tire-plots .plot-image{display:block;width:100%;aspect-ratio:1.36;cursor:zoom-in}
+.tire-plots .plot-image img{height:100%;width:100%;object-fit:contain}
+.tire-plots .sheet p+p{margin-top:12px}
+.tire-plots .example{margin-top:18px}
+@media(max-width:740px){.tire-plots .plot-image{aspect-ratio:auto}.tire-plots .plot-image img{height:auto}}
