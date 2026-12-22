@@ -233,3 +233,34 @@ tbody th{font-weight:400}
 
 .z4m .thumb img,.bracket-figure .cad img{width:184%;height:auto;left:-47.45%;top:50%;translate:0 -45.4%}
 .bracket-figure figcaption{text-align:center;font-size:15px;color:var(--sub);line-height:1.5}
+
+/* Manufacturing drawings */
+.prints{border-top:1px solid var(--line);padding:44px 0 54px}
+.print-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-bottom:30px}
+.print-head h2{font-size:clamp(28px,2.7vw,36px);letter-spacing:-.04em}
+.components{display:flex;gap:4px;flex-wrap:wrap;padding:4px;border-radius:8px;background:var(--soft)}
+.components button{justify-content:center;font-size:15px;line-height:1.4;font-weight:400;padding:10px 16px;border-radius:6px;color:var(--sub)}
+.components button[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 1px 4px #1b2e5026;font-weight:700}
+.components button:hover{color:var(--blue)}
+.sheet{display:grid;grid-template-columns:62% minmax(0,1fr);align-items:center;gap:5%}
+.sheet+.sheet{margin-top:30px}
+.prints:has(.components:not([hidden])) .sheet{margin-top:0}
+.print-view{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:1.29;border:1px solid var(--line);background:#fff;border-radius:7px;cursor:zoom-in;overflow:hidden}
+.print-view img{position:absolute;inset:0;height:100%;object-fit:contain}
+.print-view span{position:absolute;right:10px;top:10px;padding:5px 9px;border-radius:5px;background:#fff;color:var(--blue);font-size:13px;display:flex;align-items:center;gap:6px;box-shadow:0 1px 5px #1b2e5026}
+.print-view:hover{border-color:var(--blue)}
+.print-view svg{width:15px;height:15px}
+.sheet-no{font-size:13px;color:var(--blue);font-weight:bold;letter-spacing:.1em;text-transform:uppercase}
+.sheet h3{margin:9px 0 16px;font-size:clamp(24px,2vw,29px)}
+.magnified{position:relative;overflow:hidden;width:100%;max-width:320px;margin:0 0 17px;border-left:3px solid var(--blue);background:var(--soft)}
+.magnified img{position:absolute;height:auto;mix-blend-mode:multiply}
+.sheet p{line-height:1.65}
+@media(max-width:970px){.sheet{grid-template-columns:55% minmax(0,1fr);gap:4%}.sheet p{font-size:16px}.components button{padding:10px 12px}}
+@media(max-width:740px){
+ .prints{padding:32px 0}.print-head{margin-bottom:22px;gap:15px}
+ .sheet{grid-template-columns:minmax(0,1fr);gap:22px}
+ .sheet h3{font-size:23px}.print-view span{font-size:12px;right:5px;top:5px}
+ .components{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+ .components button{width:100%;padding:10px 2px;font-size:14px}
+ .magnified{max-width:265px}
+}
