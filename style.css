@@ -52,7 +52,8 @@ sup{font-size:15px;letter-spacing:0;font-weight:400;vertical-align:top;display:i
 .thumb,.mainpic{aspect-ratio:1.54;border-radius:9px;overflow:hidden;background:var(--soft);position:relative}
 .thumb img,.mainpic img{width:100%;height:100%;object-fit:contain;position:absolute;transition:transform .4s ease}
 .entry:hover img{transform:scale(1.038)}
-.ag35-wing img,.ball-valve img{padding:4.5%}
+.ball-valve img{padding:4.5%}
+.ag35-wing .thumb img{width:172%;height:auto;left:-35.6%;top:50%;translate:0 -49%}
 .entry:is(.z4m,.payload-robot,.balancing-platform,.texas-electric-tuk-tuk) img,.mainpic:is(.z4m,.payload-robot,.texas-electric-tuk-tuk) img{object-fit:cover}
 .mainpic.balancing-platform{aspect-ratio:1.25}
 .coin-rover img,.texas-electric-tuk-tuk img{mix-blend-mode:multiply}
@@ -162,7 +163,16 @@ tbody th{font-weight:400}
 .angle label:hover span{color:var(--blue)}
 .angle input:checked+span{color:var(--blue);background:white;box-shadow:0 1px 4px #1b2e5029}
 .view{grid-area:1/1;text-align:center;visibility:hidden}
-.view img{aspect-ratio:1360/924;object-fit:contain}
+/* Align the three original SolidWorks screenshots without altering their geometry. */
+.cad{display:block;position:relative;width:100%;aspect-ratio:1.6;overflow:hidden;border-radius:9px;cursor:zoom-in;background:var(--soft);margin-bottom:14px}
+.cad img{position:absolute;max-width:none;height:auto}
+.v3 img{width:164.4%;left:-32.8%;top:-18%}
+.v0 img{width:164.2%;left:-33.1%;top:-18.6%}
+.v2 img{width:165%;left:-34%;top:-18.6%}
+.cad span{position:absolute;right:10px;bottom:10px;display:grid;place-items:center;color:var(--sub);background:#fffffff2;border:1px solid var(--line);border-radius:5px;width:30px;height:30px}
+.cad:hover span,.cad:focus-visible span{color:var(--blue);border-color:currentColor}
+.angle{max-width:100%}
+.angle span{padding-inline:clamp(8px,1.15vw,17px)}
 .view figcaption{font-size:15px;color:var(--sub);line-height:1.5;padding:0 5%}
 .viewer:has([value="0"]:checked) .v0,.viewer:has([value="2"]:checked) .v2,.viewer:has([value="3"]:checked) .v3{visibility:visible}
 @supports not selector(:has(*)){.angle{display:none}.view{grid-area:auto;visibility:visible}}
@@ -203,3 +213,5 @@ tbody th{font-weight:400}
  .position,.brief,.history p{font-size:15px}
  .ongoing{font-size:12px}
 }
+
+@media(max-width:450px){.angle{gap:1px}.viewer .angle span{padding-inline:8px;font-size:13px}.cad span{width:25px;height:25px;bottom:6px;right:6px}}
