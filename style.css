@@ -215,3 +215,18 @@ tbody th{font-weight:400}
 }
 
 @media(max-width:450px){.angle{gap:1px}.viewer .angle span{padding-inline:8px;font-size:13px}.cad span{width:25px;height:25px;bottom:6px;right:6px}}
+
+/* Prototype footage */
+.demo{width:100%;margin-inline:auto;max-width:640px;scroll-margin-top:24px}
+.demo video{display:block;width:100%;height:auto;border-radius:9px;background:var(--soft)}
+.demo video:focus-visible{outline:3px solid #f29a50;outline-offset:4px}
+.demo figcaption{margin:13px 0 0;color:var(--sub);line-height:1.48;font-size:15px;text-wrap:pretty}
+.clip-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px;color:var(--ink);font-size:16px}
+.clip-title a,.watchlink{color:var(--blue)}
+.clip-title a{font-size:14px;gap:4px}
+.clip-title svg{width:15px;height:15px}
+.watchlink{font-size:16px;margin-top:20px}
+.watchlink:hover,.clip-title a:hover{text-decoration:underline;text-underline-offset:4px}
+.reference a{width:100%;cursor:zoom-in}
+.case .demo:has([src$="mindstorms-course.mp4"]){max-width:508px}
+@media(max-width:740px){.demo figcaption{font-size:14px}.watchlink{margin-top:13px}}
