@@ -55,8 +55,8 @@ sup{font-size:15px;letter-spacing:0;font-weight:400;vertical-align:top;display:i
 .ball-valve img{padding:4.5%}
 .ag35-wing .thumb img{width:172%;height:auto;left:-35.6%;top:50%;translate:0 -49%}
 .entry:is(.z4m,.payload-robot,.balancing-platform,.texas-electric-tuk-tuk) img,.mainpic:is(.z4m,.payload-robot,.texas-electric-tuk-tuk) img{object-fit:cover}
-.entry.tire-analysis .thumb img{object-fit:cover;object-position:center}
-.mainpic.tire-analysis{aspect-ratio:16/9}
+.entry.tire-analysis .thumb{background:#fff;border:1px solid var(--line)}
+.entry.tire-analysis .thumb img{object-fit:contain;padding:6px}
 .mainpic.balancing-platform{aspect-ratio:1.25}
 .coin-rover img,.texas-electric-tuk-tuk img{mix-blend-mode:multiply}
 .coin-rover img{padding:2%}
