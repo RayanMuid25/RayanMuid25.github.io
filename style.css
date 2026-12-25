@@ -58,8 +58,8 @@ sup{font-size:15px;letter-spacing:0;font-weight:400;vertical-align:top;display:i
 .entry.tire-analysis .thumb{background:#fff;border:1px solid var(--line)}
 .entry.tire-analysis .thumb img{object-fit:contain;padding:6px}
 .mainpic.balancing-platform{aspect-ratio:1.25}
-.coin-rover img,.texas-electric-tuk-tuk img{mix-blend-mode:multiply}
-.coin-rover img{padding:2%}
+.texas-electric-tuk-tuk img{mix-blend-mode:multiply}
+.coin-rover .thumb img{width:132%;height:auto;left:-14%;top:50%;translate:0 -54.5%}
 .robotic-gripper{--soft:#17191e}
 .entry.robotic-gripper img{object-fit:cover;object-position:49%}
 .mainpic.robotic-gripper{aspect-ratio:2.3}
